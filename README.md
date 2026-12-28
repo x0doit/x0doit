@@ -1,5 +1,5 @@
 <p>
-<a href="https://x0do.it"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/hero.m.svg"><img src="assets/hero.svg" width="100%" align="top" alt="x0doit — Чепела Даниэль Максимович / Daniel Chepela. Full-stack developer, Team lead at bbbike, Founder of AnimeSocial. 14.12.1999, Екатеринбург → Москва, с 2017."></picture></a><br>
+<a href="https://x0do.it"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/hero.m.svg"><img src="assets/hero.svg" width="100%" align="top" alt="x0doit — Чепела Даниэль Максимович / Daniel Chepela. Full-stack developer, Team lead at bbbike, Founder of AnimeSocial. 14.12.1999, Екатеринбург → Ларнака, с 2026."></picture></a><br>
 <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/about.m.svg"><img src="assets/about.svg" width="100%" align="top" alt="Фуллстек-разработчик, пишу код под ником x0doit. Делаю веб-сервисы, инструменты и проекты вокруг аниме-сообществ. Работаю тимлидом разработки в кикшеринговом сервисе бибибайк. Основал AnimeSocial — социальную сеть для анимешников, сейчас идёт открытый бета-тест: dev.animesocial.online. Развиваю AsoPlay — стриминговый сервис для просмотра аниме: play.animesocial.online. Также занимался крупными VK-сообществами с аудиторией 300k+ и Discord-экосистемой на 500k+ человек. — Full-stack developer, I write code as x0doit. I build web services, tools and projects around anime communities. I work as a team lead at bbbike, a kicksharing service. Founder of AnimeSocial, a social network for anime fans, now in open beta: dev.animesocial.online. I develop AsoPlay, an anime streaming service: play.animesocial.online. I have also worked with VK communities with 300k+ audience and a Discord ecosystem of 500k+ people."></picture><br>
 <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/stats.m.svg"><img src="assets/stats.svg" width="100%" align="top" alt="300k+ — аудитория VK-сообществ / VK communities audience; 500k+ — человек в Discord-экосистеме / people in a Discord ecosystem"></picture><br>
 <a href="https://dev.animesocial.online/"><picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="assets/project-animesocial.m.svg"><img src="assets/project-animesocial.svg" width="100%" align="top" alt="AnimeSocial — Социальная сеть для анимешников. Идёт открытый бета-тест. / A social network for anime fans. Now in open beta. dev.animesocial.online"></picture></a><br>
@@ -18,7 +18,7 @@
 ### x0doit — Чепела Даниэль Максимович / Daniel Chepela
 
 Full-stack developer · Team lead at bbbike · Founder of AnimeSocial<br>
-14.12.1999 · Екатеринбург → Москва, с 2017
+14.12.1999 · Екатеринбург → Ларнака, с 2026
 
 [x0do.it](https://x0do.it) · [t.me/x0doit](https://t.me/x0doit) · [vk.ru/x0doit](https://vk.ru/x0doit) · [daniel@bb.bike](mailto:daniel@bb.bike)
 
